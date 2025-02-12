@@ -6,7 +6,7 @@ Question generate_random_question() {
 
     q.a = get_rand_32() % 20 + 1;      
     q.b = get_rand_32() % 20 + 1;      
-    q.m = get_rand_32() % 10 + 1;
+    q.m = get_rand_32() % 9 + 2;
 
     return q;
 }

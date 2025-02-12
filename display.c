@@ -20,24 +20,21 @@ struct render_area frame_area = {
 uint8_t ssd[ssd1306_buffer_length];
 
 void reset_display() {
-    // zera o display inteiro
     memset(ssd, 0, ssd1306_buffer_length);
     render_on_display(ssd, &frame_area);
 }
 
 int setup_display() {
-    // Inicialização do i2c
     i2c_init(i2c1, ssd1306_i2c_clock * 1000);
     gpio_set_function(I2C_SDA, GPIO_FUNC_I2C);
     gpio_set_function(I2C_SCL, GPIO_FUNC_I2C);
     gpio_pull_up(I2C_SDA);
     gpio_pull_up(I2C_SCL);
 
-    // Processo de inicialização completo do OLED SSD1306
     ssd1306_init();
-
-    // Preparar área de renderização para o display (ssd1306_width pixels por ssd1306_n_pages páginas)
     calculate_render_area_buffer_length(&frame_area);
+
+    reset_display();
 
     return 0;
 }
@@ -47,7 +44,7 @@ int display_question(Question q, int a, int b) {
 
     char text[6][20];
     sprintf(text[0], " ");
-    sprintf(text[1], "l%d p %dr m %d", q.a, q.b, q.m);
+    sprintf(text[1], "w%d z %dy x %d", q.a, q.b, q.m);
     sprintf(text[2], " ");
     sprintf(text[3], " ");
     sprintf(text[4], "ar %d", a);
@@ -63,4 +60,25 @@ int display_question(Question q, int a, int b) {
     render_on_display(ssd, &frame_area);
 
     return 0;
+}
+
+int show_defeat_screen(int points) {
+    reset_display();
+
+    char text[6][20];
+    sprintf(text[0], "               ");
+    sprintf(text[1], "  FIM DE JOGO  ");
+    sprintf(text[3], "               ");
+    sprintf(text[4], " voce conseguiu");
+    sprintf(text[5], "    %d pontos  ", points);
+
+    int y = 0;
+    for (uint i = 0; i < 6; i++)
+    {
+        ssd1306_draw_string(ssd, 2, y, text[i]);
+        y += 8;
+    }
+
+    render_on_display(ssd, &frame_area);
+    sleep_ms(5000);
 }

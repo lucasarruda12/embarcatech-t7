@@ -35,7 +35,7 @@ pico_sdk_init()
 
 # Add executable. Default name is the project name, version 0.1
 
-add_executable(modgame modgame.c inc/ssd1306_i2c.c question.c display.c)
+add_executable(modgame modgame.c inc/ssd1306_i2c.c question.c display.c music.c)
 
 pico_set_program_name(modgame "modgame")
 pico_set_program_version(modgame "0.1")
@@ -47,6 +47,8 @@ pico_enable_stdio_usb(modgame 1)
 # Add the standard library to the build
 target_link_libraries(modgame
         pico_rand
+        hardware_pwm
+        hardware_clocks
         pico_stdlib)
 
 # Add the standard include files to the build
