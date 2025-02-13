@@ -1030,6 +1030,588 @@ CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/api/tcpip.c.o: /home/luc
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
 
+CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.o: /home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/sys.h \
+  /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/config.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/error.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+  /home/lucas/pico-sdk/src/rp2040/pico_platform/include/pico/platform.h \
+  /home/lucas/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h \
+  /home/lucas/tarefa7/include/lwipopts.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/assert.h \
+  /usr/arm-none-eabi/include/ctype.h \
+  /usr/arm-none-eabi/include/inttypes.h \
+  /usr/arm-none-eabi/include/limits.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_endian.h \
+  /usr/arm-none-eabi/include/machine/_time.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/endian.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/machine/time.h \
+  /usr/arm-none-eabi/include/machine/types.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdio.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /usr/arm-none-eabi/include/sys/_sigset.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_timespec.h \
+  /usr/arm-none-eabi/include/sys/_timeval.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/sched.h \
+  /usr/arm-none-eabi/include/sys/select.h \
+  /usr/arm-none-eabi/include/sys/stdio.h \
+  /usr/arm-none-eabi/include/sys/syslimits.h \
+  /usr/arm-none-eabi/include/sys/time.h \
+  /usr/arm-none-eabi/include/sys/timespec.h \
+  /usr/arm-none-eabi/include/sys/types.h \
+  /usr/arm-none-eabi/include/time.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
+
+CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.o: /home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+  /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/config.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/error.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+  /home/lucas/pico-sdk/src/rp2040/pico_platform/include/pico/platform.h \
+  /home/lucas/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h \
+  /home/lucas/tarefa7/include/lwipopts.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/assert.h \
+  /usr/arm-none-eabi/include/ctype.h \
+  /usr/arm-none-eabi/include/inttypes.h \
+  /usr/arm-none-eabi/include/limits.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_endian.h \
+  /usr/arm-none-eabi/include/machine/_time.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/endian.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/machine/time.h \
+  /usr/arm-none-eabi/include/machine/types.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdio.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /usr/arm-none-eabi/include/sys/_sigset.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_timespec.h \
+  /usr/arm-none-eabi/include/sys/_timeval.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/sched.h \
+  /usr/arm-none-eabi/include/sys/select.h \
+  /usr/arm-none-eabi/include/sys/stdio.h \
+  /usr/arm-none-eabi/include/sys/syslimits.h \
+  /usr/arm-none-eabi/include/sys/time.h \
+  /usr/arm-none-eabi/include/sys/timespec.h \
+  /usr/arm-none-eabi/include/sys/types.h \
+  /usr/arm-none-eabi/include/time.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
+
+CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.o: /home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/altcp_proxyconnect.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+  /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/config.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/error.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+  /home/lucas/pico-sdk/src/rp2040/pico_platform/include/pico/platform.h \
+  /home/lucas/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h \
+  /home/lucas/tarefa7/include/lwipopts.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/assert.h \
+  /usr/arm-none-eabi/include/ctype.h \
+  /usr/arm-none-eabi/include/inttypes.h \
+  /usr/arm-none-eabi/include/limits.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_endian.h \
+  /usr/arm-none-eabi/include/machine/_time.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/endian.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/machine/time.h \
+  /usr/arm-none-eabi/include/machine/types.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdio.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /usr/arm-none-eabi/include/sys/_sigset.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_timespec.h \
+  /usr/arm-none-eabi/include/sys/_timeval.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/sched.h \
+  /usr/arm-none-eabi/include/sys/select.h \
+  /usr/arm-none-eabi/include/sys/stdio.h \
+  /usr/arm-none-eabi/include/sys/syslimits.h \
+  /usr/arm-none-eabi/include/sys/time.h \
+  /usr/arm-none-eabi/include/sys/timespec.h \
+  /usr/arm-none-eabi/include/sys/types.h \
+  /usr/arm-none-eabi/include/time.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
+
+CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.o: /home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c \
+  /home/lucas/pico-sdk/lib/lwip/src/apps/http/fsdata.c \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/fs.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/httpd_opts.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/def.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/err.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/iana.h \
+  /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/config.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/error.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+  /home/lucas/pico-sdk/src/rp2040/pico_platform/include/pico/platform.h \
+  /home/lucas/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h \
+  /home/lucas/tarefa7/include/lwipopts.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/assert.h \
+  /usr/arm-none-eabi/include/ctype.h \
+  /usr/arm-none-eabi/include/inttypes.h \
+  /usr/arm-none-eabi/include/limits.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_endian.h \
+  /usr/arm-none-eabi/include/machine/_time.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/endian.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/machine/time.h \
+  /usr/arm-none-eabi/include/machine/types.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdio.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/string.h \
+  /usr/arm-none-eabi/include/strings.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /usr/arm-none-eabi/include/sys/_sigset.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_timespec.h \
+  /usr/arm-none-eabi/include/sys/_timeval.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/sched.h \
+  /usr/arm-none-eabi/include/sys/select.h \
+  /usr/arm-none-eabi/include/sys/stdio.h \
+  /usr/arm-none-eabi/include/sys/string.h \
+  /usr/arm-none-eabi/include/sys/syslimits.h \
+  /usr/arm-none-eabi/include/sys/time.h \
+  /usr/arm-none-eabi/include/sys/timespec.h \
+  /usr/arm-none-eabi/include/sys/types.h \
+  /usr/arm-none-eabi/include/time.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
+
+CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.o: /home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp_tcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp_tls.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/http_client.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/def.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/dns.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/err.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/icmp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/init.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip6.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip6_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/mem.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/memp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netif.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/pbuf.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/mem_priv.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/memp_priv.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/memp_std.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/iana.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/icmp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip4.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/stats.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcpbase.h \
+  /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/config.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/error.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+  /home/lucas/pico-sdk/src/rp2040/pico_platform/include/pico/platform.h \
+  /home/lucas/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h \
+  /home/lucas/tarefa7/include/lwipopts.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/assert.h \
+  /usr/arm-none-eabi/include/ctype.h \
+  /usr/arm-none-eabi/include/inttypes.h \
+  /usr/arm-none-eabi/include/limits.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_endian.h \
+  /usr/arm-none-eabi/include/machine/_time.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/endian.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/machine/time.h \
+  /usr/arm-none-eabi/include/machine/types.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdio.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/string.h \
+  /usr/arm-none-eabi/include/strings.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /usr/arm-none-eabi/include/sys/_sigset.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_timespec.h \
+  /usr/arm-none-eabi/include/sys/_timeval.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/sched.h \
+  /usr/arm-none-eabi/include/sys/select.h \
+  /usr/arm-none-eabi/include/sys/stdio.h \
+  /usr/arm-none-eabi/include/sys/string.h \
+  /usr/arm-none-eabi/include/sys/syslimits.h \
+  /usr/arm-none-eabi/include/sys/time.h \
+  /usr/arm-none-eabi/include/sys/timespec.h \
+  /usr/arm-none-eabi/include/sys/types.h \
+  /usr/arm-none-eabi/include/time.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
+
+CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.o: /home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c \
+  /home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd_structs.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp_tcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/fs.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/httpd.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/httpd_opts.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/def.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/err.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/icmp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/init.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip6.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip6_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/mem.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/memp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netif.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/pbuf.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/mem_priv.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/memp_priv.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/memp_std.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/iana.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/icmp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip4.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/stats.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcpbase.h \
+  /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/config.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/error.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+  /home/lucas/pico-sdk/src/rp2040/pico_platform/include/pico/platform.h \
+  /home/lucas/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h \
+  /home/lucas/tarefa7/include/lwipopts.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/assert.h \
+  /usr/arm-none-eabi/include/ctype.h \
+  /usr/arm-none-eabi/include/inttypes.h \
+  /usr/arm-none-eabi/include/limits.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_endian.h \
+  /usr/arm-none-eabi/include/machine/_time.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/endian.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/machine/time.h \
+  /usr/arm-none-eabi/include/machine/types.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdio.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/string.h \
+  /usr/arm-none-eabi/include/strings.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /usr/arm-none-eabi/include/sys/_sigset.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_timespec.h \
+  /usr/arm-none-eabi/include/sys/_timeval.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/sched.h \
+  /usr/arm-none-eabi/include/sys/select.h \
+  /usr/arm-none-eabi/include/sys/stdio.h \
+  /usr/arm-none-eabi/include/sys/string.h \
+  /usr/arm-none-eabi/include/sys/syslimits.h \
+  /usr/arm-none-eabi/include/sys/time.h \
+  /usr/arm-none-eabi/include/sys/timespec.h \
+  /usr/arm-none-eabi/include/sys/types.h \
+  /usr/arm-none-eabi/include/time.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
+
+CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.o: /home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c \
+  /home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmp_msg.h \
+  /home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_priv.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/snmp_opts.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/snmpv3.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/err.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/sys.h \
+  /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/config.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/error.h \
+  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+  /home/lucas/pico-sdk/src/rp2040/pico_platform/include/pico/platform.h \
+  /home/lucas/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h \
+  /home/lucas/tarefa7/include/lwipopts.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/assert.h \
+  /usr/arm-none-eabi/include/ctype.h \
+  /usr/arm-none-eabi/include/inttypes.h \
+  /usr/arm-none-eabi/include/limits.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_endian.h \
+  /usr/arm-none-eabi/include/machine/_time.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/endian.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/machine/time.h \
+  /usr/arm-none-eabi/include/machine/types.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdio.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/string.h \
+  /usr/arm-none-eabi/include/strings.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /usr/arm-none-eabi/include/sys/_sigset.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_timespec.h \
+  /usr/arm-none-eabi/include/sys/_timeval.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/sched.h \
+  /usr/arm-none-eabi/include/sys/select.h \
+  /usr/arm-none-eabi/include/sys/stdio.h \
+  /usr/arm-none-eabi/include/sys/string.h \
+  /usr/arm-none-eabi/include/sys/syslimits.h \
+  /usr/arm-none-eabi/include/sys/time.h \
+  /usr/arm-none-eabi/include/sys/timespec.h \
+  /usr/arm-none-eabi/include/sys/types.h \
+  /usr/arm-none-eabi/include/time.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
+
 CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/core/altcp.c.o: /home/lucas/pico-sdk/lib/lwip/src/core/altcp.c \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
@@ -11916,6 +12498,41 @@ CMakeFiles/modgame.dir/src/display.c.o: /home/lucas/tarefa7/src/display.c \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h
 
 CMakeFiles/modgame.dir/src/modgame.c.o: /home/lucas/tarefa7/src/modgame.c \
+  /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43.h \
+  /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_config.h \
+  /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_country.h \
+  /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_ll.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/http_client.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/def.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/dhcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/err.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/icmp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip6.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip6_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip_addr.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/mem.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/memp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netif.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/pbuf.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/mem_priv.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/memp_priv.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/memp_std.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/iana.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/icmp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip4.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/udp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/stats.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcp.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcpbase.h \
+  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/udp.h \
   /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
   /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
   /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
@@ -11961,40 +12578,75 @@ CMakeFiles/modgame.dir/src/modgame.c.o: /home/lucas/tarefa7/src/modgame.c \
   /home/lucas/pico-sdk/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
   /home/lucas/pico-sdk/src/rp2_common/hardware_timer/include/hardware/timer.h \
   /home/lucas/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_async_context/include/pico/async_context.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/include/pico/cyw43_arch.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/include/pico/cyw43_arch/arch_threadsafe_background.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_driver/include/cyw43_configport.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
   /home/lucas/pico-sdk/src/rp2_common/pico_multicore/include/pico/multicore.h \
   /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
   /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
   /home/lucas/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
+  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
   /home/lucas/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
   /home/lucas/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
   generated/pico_base/pico/config_autogen.h \
   generated/pico_base/pico/version.h \
   /home/lucas/tarefa7/include/display.h \
+  /home/lucas/tarefa7/include/lwipopts.h \
   /home/lucas/tarefa7/include/music.h \
   /home/lucas/tarefa7/include/question.h \
   /home/lucas/tarefa7/include/wifi.h \
   /usr/arm-none-eabi/include/_ansi.h \
   /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
   /usr/arm-none-eabi/include/assert.h \
+  /usr/arm-none-eabi/include/ctype.h \
+  /usr/arm-none-eabi/include/inttypes.h \
+  /usr/arm-none-eabi/include/limits.h \
   /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_endian.h \
+  /usr/arm-none-eabi/include/machine/_time.h \
   /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/endian.h \
   /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/machine/time.h \
+  /usr/arm-none-eabi/include/machine/types.h \
   /usr/arm-none-eabi/include/newlib.h \
   /usr/arm-none-eabi/include/stdint.h \
   /usr/arm-none-eabi/include/stdio.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/string.h \
+  /usr/arm-none-eabi/include/strings.h \
   /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+  /usr/arm-none-eabi/include/sys/_sigset.h \
   /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_timespec.h \
+  /usr/arm-none-eabi/include/sys/_timeval.h \
   /usr/arm-none-eabi/include/sys/_types.h \
   /usr/arm-none-eabi/include/sys/cdefs.h \
   /usr/arm-none-eabi/include/sys/config.h \
   /usr/arm-none-eabi/include/sys/features.h \
   /usr/arm-none-eabi/include/sys/lock.h \
   /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/sched.h \
+  /usr/arm-none-eabi/include/sys/select.h \
   /usr/arm-none-eabi/include/sys/stdio.h \
+  /usr/arm-none-eabi/include/sys/string.h \
+  /usr/arm-none-eabi/include/sys/syslimits.h \
+  /usr/arm-none-eabi/include/sys/time.h \
+  /usr/arm-none-eabi/include/sys/timespec.h \
+  /usr/arm-none-eabi/include/sys/types.h \
+  /usr/arm-none-eabi/include/time.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
-  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
 
 CMakeFiles/modgame.dir/src/music.c.o: /home/lucas/tarefa7/src/music.c \
   /home/lucas/pico-sdk/src/boards/include/boards/pico_w.h \
@@ -12111,10 +12763,8 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/def.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/dhcp.h \
-  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/dns.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/err.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/icmp.h \
-  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/init.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4_addr.h \
@@ -12123,7 +12773,6 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip_addr.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/mem.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/memp.h \
-  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netdb.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netif.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/pbuf.h \
@@ -12135,7 +12784,6 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip4.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/udp.h \
-  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/sockets.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/stats.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcp.h \
   /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcpbase.h \
@@ -12246,8 +12894,6 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h
 
 
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/http_client.h:
-
 /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pwm.h:
 
 /home/lucas/tarefa7/include/music.h:
@@ -12265,8 +12911,6 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
 /home/lucas/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c:
 
 /home/lucas/pico-sdk/src/rp2_common/pico_stdio/stdio.c:
-
-/home/lucas/pico-sdk/src/rp2040/boot_stage2/include/boot_stage2/config.h:
 
 /home/lucas/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/defs.h:
 
@@ -12291,8 +12935,6 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
 /home/lucas/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/include/pico/fix/rp2040_usb_device_enumeration.h:
 
 /usr/arm-none-eabi/include/math.h:
-
-/home/lucas/pico-sdk/src/rp2_common/pico_double/double_math.c:
 
 /home/lucas/pico-sdk/src/rp2_common/pico_bootrom/include/pico/bootrom/sf_table.h:
 
@@ -12436,8 +13078,6 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
 
 /home/lucas/pico-sdk/src/common/pico_sync/sem.c:
 
-/home/lucas/pico-sdk/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h:
-
 /home/lucas/pico-sdk/src/rp2_common/pico_runtime/include/pico/runtime.h:
 
 /home/lucas/pico-sdk/src/rp2_common/pico_bootrom/include/pico/bootrom/lock.h:
@@ -12459,8 +13099,6 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
 /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/usb_dpram.h:
 
 /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/usb.h:
-
-/home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/usb.h:
 
 /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h:
 
@@ -12538,8 +13176,6 @@ pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h:
 
 /home/lucas/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c:
 
-/home/lucas/pico-sdk/lib/lwip/src/include/netif/zepif.h:
-
 /home/lucas/pico-sdk/lib/lwip/src/netif/zepif.c:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/netif/slipif.h:
@@ -12556,7 +13192,47 @@ pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/netif/ppp/pppol2tp.c:
 
-/home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_debug_pins.h:
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/pppcrypt.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/sha1.c:
+
+/home/lucas/pico-sdk/src/rp2_common/pico_runtime/runtime.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/md5.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/md4.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/des.c:
+
+/usr/arm-none-eabi/include/c++/14.2.0/bits/std_abs.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/arc4.c:
+
+/home/lucas/pico-sdk/src/common/hardware_claim/claim.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/multilink.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/magic.c:
+
+/home/lucas/pico-sdk/src/rp2_common/hardware_sync/include/hardware/sync.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/lcp.c:
+
+/home/lucas/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c:
+
+/home/lucas/pico-sdk/src/common/boot_picoboot_headers/include/boot/picoboot.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/ipv6cp.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/ipcp.c:
+
+/home/lucas/pico-sdk/src/rp2_common/hardware_dma/dma.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/fsm.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/ecp.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/eap.c:
 
 /home/lucas/pico-sdk/lib/tinyusb/src/common/tusb_common.h:
 
@@ -12582,6 +13258,12 @@ pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h:
 
 /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h:
 
+/home/lucas/pico-sdk/src/rp2_common/hardware_ticks/include/hardware/ticks.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/ppp.c:
+
+/usr/arm-none-eabi/include/sys/timespec.h:
+
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip_addr.h:
 
 /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c:
@@ -12593,12 +13275,6 @@ pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h:
 /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/busctrl.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/api/tcpip.c:
-
-/home/lucas/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c:
-
-/home/lucas/pico-sdk/src/common/boot_picoboot_headers/include/boot/picoboot.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/ipv6cp.c:
 
 /usr/arm-none-eabi/include/sys/string.h:
 
@@ -12613,8 +13289,6 @@ pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h:
 /home/lucas/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/inet_chksum.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/ipcp.c:
 
 /home/lucas/tarefa7/src/display.c:
 
@@ -12660,6 +13334,8 @@ pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h:
 
 /usr/arm-none-eabi/include/machine/stdlib.h:
 
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp_tls.h:
+
 /usr/arm-none-eabi/include/machine/endian.h:
 
 /usr/arm-none-eabi/include/machine/_types.h:
@@ -12668,17 +13344,9 @@ pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/pbuf.c:
 
-/home/lucas/pico-sdk/src/rp2_common/hardware_sync/include/hardware/sync.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/lcp.c:
-
 /usr/arm-none-eabi/include/time.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/netif/bridgeif.h:
-
-/home/lucas/pico-sdk/src/rp2_common/hardware_dma/dma.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/fsm.c:
 
 /usr/arm-none-eabi/include/machine/_default_types.h:
 
@@ -12708,6 +13376,12 @@ pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h:
 
 generated/pico_base/pico/version.h:
 
+/home/lucas/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/code.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/eui64.c:
+
+/home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h:
+
 /home/lucas/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.h:
 
 /usr/arm-none-eabi/include/sys/stdio.h:
@@ -12721,8 +13395,6 @@ generated/pico_base/pico/version.h:
 /home/lucas/pico-sdk/src/rp2_common/pico_multicore/include/pico/multicore.h:
 
 /home/lucas/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/autoip.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/udp.h:
 
@@ -12748,15 +13420,35 @@ generated/pico_base/pico/version.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h:
 
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/autoip.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/snmpv3.h:
+
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/mem.h:
 
 /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/psm.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netdb.h:
 
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/demand.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/udp.h:
+
 /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/ipv4/igmp.c:
+
+/home/lucas/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/pppoe.c:
+
+/usr/arm-none-eabi/include/sys/_sigset.h:
+
+/usr/arm-none-eabi/include/_ansi.h:
+
+/home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_debug_pins.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd_structs.h:
 
 /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/xip.h:
 
@@ -12802,23 +13494,15 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/netif/lowpan6_ble.c:
 
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/pppcrypt.c:
-
 /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pads_bank0.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/ipv6/ip6_addr.c:
 
+/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c:
+
 /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/rtc.h:
 
 /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c:
-
-/home/lucas/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c:
-
-/usr/arm-none-eabi/include/sys/_sigset.h:
-
-/usr/arm-none-eabi/include/_ansi.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/pppoe.c:
 
 /home/lucas/tarefa7/include/inc/ssd1306_font.h:
 
@@ -12863,6 +13547,8 @@ generated/pico_base/pico/config_autogen.h:
 /home/lucas/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h:
 
 /usr/arm-none-eabi/include/sys/types.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/ipv4/ip4_frag.c:
 
@@ -12926,11 +13612,11 @@ generated/pico_base/pico/config_autogen.h:
 
 /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h:
 
+/home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c:
+
 /home/lucas/pico-sdk/src/common/pico_time/include/pico/time.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/netif/ppp/ppp_opts.h:
-
-/home/lucas/pico-sdk/src/rp2_common/hardware_irq/include/hardware/irq.h:
 
 /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pads_bank0.h:
 
@@ -12942,6 +13628,8 @@ generated/pico_base/pico/config_autogen.h:
 
 /usr/arm-none-eabi/include/sys/_locale.h:
 
+/home/lucas/pico-sdk/lib/lwip/src/apps/http/fsdata.c:
+
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netif.h:
 
 /home/lucas/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c:
@@ -12951,8 +13639,6 @@ generated/pico_base/pico/config_autogen.h:
 /home/lucas/pico-sdk/lib/tinyusb/src/common/tusb_debug.h:
 
 /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/interp.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/eap.c:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip.h:
 
@@ -13008,8 +13694,6 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/lucas/pico-sdk/src/rp2_common/hardware_base/include/hardware/address_mapped.h:
 
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/ecp.c:
-
 /usr/arm-none-eabi/include/ctype.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/etharp.h:
@@ -13062,21 +13746,95 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/api/sockets.c:
 
+/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c:
+
+/home/lucas/pico-sdk/src/rp2_common/pico_runtime_init/include/pico/runtime_init.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/fs.h:
+
+/home/lucas/pico-sdk/src/rp2_common/hardware_pwm/include/hardware/pwm.h:
+
+/home/lucas/pico-sdk/src/rp2_common/hardware_flash/flash.c:
+
+/home/lucas/pico-sdk/lib/tinyusb/src/tusb.h:
+
+/home/lucas/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/core/inet_chksum.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/iana.h:
+
+/home/lucas/pico-sdk/src/rp2_common/pico_double/double_math.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/nd6.h:
+
+/home/lucas/pico-sdk/src/rp2_common/pico_async_context/include/pico/async_context_base.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/dhcp6.h:
+
+/home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/netif/zepif.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_priv.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp_tcp.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/snmp.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/netif/lowpan6_ble.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/http_client.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/altcp_proxyconnect.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/tcp_priv.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/icmp.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/httpd_opts.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcpbase.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/core/ipv4/autoip.c:
+
+/home/lucas/pico-sdk/src/rp2040/boot_stage2/include/boot_stage2/config.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/httpd.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c:
+
+/home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/usb.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmp_msg.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/netif/lowpan6_opts.h:
+
+/home/lucas/pico-sdk/src/rp2_common/hardware_irq/include/hardware/irq.h:
+
+/home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/snmp_opts.h:
+
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/sockets.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/ipv6/ip6.c:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/altcp.c:
 
+/home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/pppapi.c:
+
+/home/lucas/pico-sdk/lib/lwip/src/core/altcp_alloc.c:
+
 /home/lucas/pico-sdk/lib/lwip/src/core/def.c:
 
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/udp.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/demand.c:
-
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/dns.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/md4.c:
 
 /home/lucas/pico-sdk/src/common/boot_picoboot_headers/include/boot/picoboot_constants.h:
 
@@ -13094,29 +13852,15 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/mld6.h:
 
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/nd6.h:
-
-/home/lucas/pico-sdk/src/rp2_common/pico_async_context/include/pico/async_context_base.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/dhcp6.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/tcp_priv.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/icmp.h:
-
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/tcp.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/nd6_priv.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcpbase.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/netif/lowpan6_common.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/netif/ppp/ppp_impl.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/ip.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/core/ipv4/autoip.c:
 
 /home/lucas/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h:
 
@@ -13125,26 +13869,6 @@ generated/pico_base/pico/config_autogen.h:
 /home/lucas/pico-sdk/lib/lwip/src/core/ipv4/dhcp.c:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/dhcp.h:
-
-/home/lucas/pico-sdk/src/rp2_common/hardware_pwm/include/hardware/pwm.h:
-
-/home/lucas/pico-sdk/src/rp2_common/hardware_flash/flash.c:
-
-/home/lucas/pico-sdk/lib/tinyusb/src/tusb.h:
-
-/home/lucas/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/core/inet_chksum.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/iana.h:
-
-/usr/arm-none-eabi/include/c++/14.2.0/bits/std_abs.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/arc4.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/snmp.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/netif/lowpan6_ble.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/ipv4/ip4.c:
 
@@ -13183,10 +13907,6 @@ generated/pico_base/pico/config_autogen.h:
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/raw.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/core/memp.c:
-
-/home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp.h:
 
 /home/lucas/tarefa7/src/question.c:
 
@@ -13228,48 +13948,14 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/netif/bridgeif.c:
 
-/home/lucas/pico-sdk/src/common/hardware_claim/claim.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/multilink.c:
-
 /home/lucas/tarefa7/include/inc/ssd1306_i2c.c:
 
 /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_country.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/netif/lowpan6.h:
 
-/home/lucas/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/code.h:
-
-/home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/eui64.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/include/netif/lowpan6_opts.h:
-
 /home/lucas/pico-sdk/src/rp2_common/hardware_irq/irq.c:
 
 /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/mem_priv.h:
 
 /home/lucas/pico-sdk/lib/lwip/src/netif/ppp/chap-new.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/magic.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/des.c:
-
-/home/lucas/pico-sdk/src/rp2_common/pico_runtime/runtime.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/md5.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/polarssl/sha1.c:
-
-/home/lucas/pico-sdk/src/rp2_common/hardware_ticks/include/hardware/ticks.h:
-
-/usr/arm-none-eabi/include/sys/timespec.h:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/ppp.c:
-
-/home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/core/altcp_alloc.c:
-
-/home/lucas/pico-sdk/lib/lwip/src/netif/ppp/pppapi.c:

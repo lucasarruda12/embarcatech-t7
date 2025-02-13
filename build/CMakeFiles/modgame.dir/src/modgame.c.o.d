@@ -75,6 +75,76 @@ CMakeFiles/modgame.dir/src/modgame.c.o: /home/lucas/tarefa7/src/modgame.c \
  /home/lucas/pico-sdk/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
  /home/lucas/pico-sdk/src/common/pico_sync/include/pico/mutex.h \
  /home/lucas/pico-sdk/src/common/pico_sync/include/pico/critical_section.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/include/pico/cyw43_arch.h \
+ /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43.h \
+ /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_config.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_driver/include/cyw43_configport.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netif.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
+ /home/lucas/tarefa7/include/lwipopts.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/debug.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/arch.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_lwip/include/arch/cc.h \
+ /usr/arm-none-eabi/include/sys/time.h \
+ /usr/arm-none-eabi/include/sys/_timeval.h \
+ /usr/arm-none-eabi/include/sys/types.h \
+ /usr/arm-none-eabi/include/machine/endian.h \
+ /usr/arm-none-eabi/include/machine/_endian.h \
+ /usr/arm-none-eabi/include/sys/select.h \
+ /usr/arm-none-eabi/include/sys/_sigset.h \
+ /usr/arm-none-eabi/include/sys/timespec.h \
+ /usr/arm-none-eabi/include/sys/_timespec.h \
+ /usr/arm-none-eabi/include/sys/_pthreadtypes.h \
+ /usr/arm-none-eabi/include/sys/sched.h \
+ /usr/arm-none-eabi/include/machine/types.h \
+ /usr/arm-none-eabi/include/time.h \
+ /usr/arm-none-eabi/include/machine/time.h \
+ /usr/arm-none-eabi/include/sys/_locale.h \
+ /usr/arm-none-eabi/include/machine/_time.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
+ /usr/arm-none-eabi/include/stdlib.h \
+ /usr/arm-none-eabi/include/machine/stdlib.h \
+ /usr/arm-none-eabi/include/alloca.h \
+ /usr/arm-none-eabi/include/inttypes.h \
+ /usr/lib/gcc/arm-none-eabi/14.2.0/include/limits.h \
+ /usr/lib/gcc/arm-none-eabi/14.2.0/include/syslimits.h \
+ /usr/arm-none-eabi/include/limits.h \
+ /usr/arm-none-eabi/include/sys/syslimits.h \
+ /usr/arm-none-eabi/include/ctype.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/err.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip_addr.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/def.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4_addr.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip6_addr.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/def.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/pbuf.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/stats.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/mem.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/memp.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/memp_std.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/memp_priv.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/priv/mem_priv.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/dhcp.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/udp.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip4.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip4.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/ip6.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/udp.h \
+ /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_ll.h \
+ /usr/arm-none-eabi/include/string.h /usr/arm-none-eabi/include/strings.h \
+ /usr/arm-none-eabi/include/sys/string.h \
+ /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_country.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_async_context/include/pico/async_context.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/include/pico/cyw43_arch/arch_threadsafe_background.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/http_client.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcp.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcpbase.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/icmp.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/icmp.h \
+ /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/iana.h \
  /home/lucas/tarefa7/include/question.h \
  /home/lucas/tarefa7/include/display.h \
  /home/lucas/tarefa7/include/question.h \

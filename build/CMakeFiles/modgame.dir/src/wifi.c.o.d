@@ -1,5 +1,5 @@
 CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
- /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/include/pico/cyw43_arch.h \
+ /home/lucas/pico-sdk/src/common/pico_stdlib_headers/include/pico/stdlib.h \
  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico.h \
  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/assert.h \
@@ -31,36 +31,50 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
  /home/lucas/pico-sdk/src/common/pico_base_headers/include/pico/error.h \
- /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43.h \
- /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_config.h \
- /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_driver/include/cyw43_configport.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
+ /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+ /home/lucas/pico-sdk/src/common/pico_time/include/pico/time.h \
+ /home/lucas/pico-sdk/src/rp2_common/hardware_timer/include/hardware/timer.h \
+ /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/timer.h \
+ /home/lucas/pico-sdk/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+ /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/timer.h \
+ /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/intctrl.h \
  /home/lucas/pico-sdk/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/sio.h \
- /home/lucas/pico-sdk/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/interp.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pads_bank0.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pads_bank0.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/io_bank0.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/io_bank0.h \
  /home/lucas/pico-sdk/src/rp2_common/hardware_irq/include/hardware/irq.h \
- /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/intctrl.h \
  /home/lucas/pico-sdk/src/rp2040/pico_platform/include/pico/platform/cpu_regs.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/m0plus.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/m0plus.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/nvic.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/scb.h \
- /home/lucas/pico-sdk/src/common/pico_time/include/pico/time.h \
- /home/lucas/pico-sdk/src/rp2_common/hardware_timer/include/hardware/timer.h \
- /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/timer.h \
- /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/timer.h \
- /usr/arm-none-eabi/include/stdio.h \
- /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
+ /home/lucas/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
+ /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/uart.h \
+ /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/uart.h \
+ /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/dreq.h \
+ /home/lucas/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h \
+ /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
+ /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+ /usr/arm-none-eabi/include/string.h \
  /usr/arm-none-eabi/include/sys/reent.h \
  /usr/arm-none-eabi/include/_ansi.h \
  /usr/arm-none-eabi/include/sys/_types.h \
  /usr/arm-none-eabi/include/machine/_types.h \
  /usr/arm-none-eabi/include/sys/lock.h \
+ /usr/arm-none-eabi/include/sys/_locale.h \
+ /usr/arm-none-eabi/include/strings.h \
+ /usr/arm-none-eabi/include/sys/string.h \
+ /usr/arm-none-eabi/include/stdio.h \
  /usr/arm-none-eabi/include/sys/stdio.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/include/pico/cyw43_arch.h \
+ /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43.h \
+ /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_config.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_driver/include/cyw43_configport.h \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netif.h \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/opt.h \
  /home/lucas/tarefa7/include/lwipopts.h \
@@ -81,7 +95,6 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
  /usr/arm-none-eabi/include/machine/types.h \
  /usr/arm-none-eabi/include/time.h \
  /usr/arm-none-eabi/include/machine/time.h \
- /usr/arm-none-eabi/include/sys/_locale.h \
  /usr/arm-none-eabi/include/machine/_time.h \
  /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
  /usr/arm-none-eabi/include/stdlib.h \
@@ -115,21 +128,9 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/ip.h \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/udp.h \
  /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_ll.h \
- /usr/arm-none-eabi/include/string.h /usr/arm-none-eabi/include/strings.h \
- /usr/arm-none-eabi/include/sys/string.h \
  /home/lucas/pico-sdk/lib/cyw43-driver/src/cyw43_country.h \
  /home/lucas/pico-sdk/src/rp2_common/pico_async_context/include/pico/async_context.h \
  /home/lucas/pico-sdk/src/rp2_common/pico_cyw43_arch/include/pico/cyw43_arch/arch_threadsafe_background.h \
- /home/lucas/pico-sdk/src/common/pico_stdlib_headers/include/pico/stdlib.h \
- /home/lucas/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
- /home/lucas/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
- /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/uart.h \
- /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/uart.h \
- /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/dreq.h \
- /home/lucas/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h \
- /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
- /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h \
- /home/lucas/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/apps/http_client.h \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/altcp.h \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/tcp.h \
@@ -137,8 +138,4 @@ CMakeFiles/modgame.dir/src/wifi.c.o: /home/lucas/tarefa7/src/wifi.c \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/icmp.h \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/icmp.h \
  /home/lucas/pico-sdk/lib/lwip/src/include/lwip/prot/iana.h \
- /home/lucas/pico-sdk/lib/lwip/src/include/lwip/dns.h \
- /home/lucas/pico-sdk/lib/lwip/src/include/lwip/init.h \
- /home/lucas/pico-sdk/lib/lwip/src/include/lwip/netdb.h \
- /home/lucas/pico-sdk/lib/lwip/src/include/lwip/sockets.h \
  /home/lucas/tarefa7/include/wifi.h /home/lucas/tarefa7/include/music.h

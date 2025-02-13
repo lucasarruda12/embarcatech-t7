@@ -1,5 +1,7 @@
 # Hashes of file build rules.
 20612b9ddd1cc71b4e6d413b71014417 CMakeFiles/binary_data
 5dcc2f8b253dea712429e74e5e38050c flash_id_bin.h
+43bb20ab4766c7f784b2ea0133cdba0b lib/mbedtls/CMakeFiles/apidoc
+d60abb0c85b7120dbaa54cd58a41dc1f lib/mbedtls/library/CMakeFiles/lib
 fbea760756972d3dade3fac50d22ed03 rp2350.rom.h
 5e51ad3675c5822760ddb6f3d7dbe5de xip_ram_perms_elf.h

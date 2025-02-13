@@ -63,7 +63,7 @@ int display_question(Question q, int a, int b) {
     return 0;
 }
 
-int show_defeat_screen(int points) {
+int display_defeat_screen(int points) {
     reset_display();
 
     char text[6][20];
@@ -81,5 +81,4 @@ int show_defeat_screen(int points) {
     }
 
     render_on_display(ssd, &frame_area);
-    sleep_ms(5000);
 }

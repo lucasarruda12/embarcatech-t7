@@ -1,2 +1,2 @@
-/sbin/ar qc libbintool.a CMakeFiles/bintool.dir/bintool.cpp.o
+/sbin/ar qc libbintool.a CMakeFiles/bintool.dir/bintool.cpp.o CMakeFiles/bintool.dir/mbedtls_wrapper.c.o
 /sbin/ranlib libbintool.a

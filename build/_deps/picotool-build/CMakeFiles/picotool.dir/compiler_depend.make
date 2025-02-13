@@ -406,6 +406,21 @@ CMakeFiles/picotool.dir/lib/whereami/whereami.c.o: /home/lucas/tarefa7/build/_de
   /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stdint.h
 
 CMakeFiles/picotool.dir/main.cpp.o: /home/lucas/tarefa7/build/_deps/picotool-src/main.cpp \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/aes.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/bignum.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/check_config.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/config.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ctr_drbg.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ecdsa.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ecp.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/entropy.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/md.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/pk.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/platform_time.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/platform_util.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/rsa.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/sha256.h \
+  /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/sha512.h \
   /home/lucas/pico-sdk/src/common/boot_picobin_headers/include/boot/picobin.h \
   /home/lucas/pico-sdk/src/common/boot_picoboot_headers/include/boot/picoboot.h \
   /home/lucas/pico-sdk/src/common/boot_picoboot_headers/include/boot/picoboot_constants.h \
@@ -421,6 +436,7 @@ CMakeFiles/picotool.dir/main.cpp.o: /home/lucas/tarefa7/build/_deps/picotool-src
   /home/lucas/pico-sdk/src/rp2_common/boot_bootrom_headers/include/boot/bootrom_constants.h \
   /home/lucas/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb/reset_interface.h \
   /home/lucas/tarefa7/build/_deps/picotool-src/bintool/bintool.h \
+  /home/lucas/tarefa7/build/_deps/picotool-src/bintool/mbedtls_wrapper.h \
   /home/lucas/tarefa7/build/_deps/picotool-src/bintool/metadata.h \
   /home/lucas/tarefa7/build/_deps/picotool-src/cli.h \
   /home/lucas/tarefa7/build/_deps/picotool-src/clipp/clipp.h \
@@ -461,12 +477,15 @@ CMakeFiles/picotool.dir/main.cpp.o: /home/lucas/tarefa7/build/_deps/picotool-src
   /usr/include/bits/iscanonical.h \
   /usr/include/bits/libc-header-start.h \
   /usr/include/bits/libm-simd-decl-stubs.h \
+  /usr/include/bits/local_lim.h \
   /usr/include/bits/locale.h \
   /usr/include/bits/long-double.h \
   /usr/include/bits/math-vector.h \
   /usr/include/bits/mathcalls-helper-functions.h \
   /usr/include/bits/mathcalls-narrow.h \
   /usr/include/bits/mathcalls.h \
+  /usr/include/bits/posix1_lim.h \
+  /usr/include/bits/posix2_lim.h \
   /usr/include/bits/posix_opt.h \
   /usr/include/bits/pthread_stack_min-dynamic.h \
   /usr/include/bits/pthreadtypes-arch.h \
@@ -535,12 +554,14 @@ CMakeFiles/picotool.dir/main.cpp.o: /home/lucas/tarefa7/build/_deps/picotool-src
   /usr/include/bits/types/wint_t.h \
   /usr/include/bits/typesizes.h \
   /usr/include/bits/uintn-identity.h \
+  /usr/include/bits/uio_lim.h \
   /usr/include/bits/unistd_ext.h \
   /usr/include/bits/waitflags.h \
   /usr/include/bits/waitstatus.h \
   /usr/include/bits/wchar.h \
   /usr/include/bits/wctype-wchar.h \
   /usr/include/bits/wordsize.h \
+  /usr/include/bits/xopen_lim.h \
   /usr/include/c++/14.2.1/algorithm \
   /usr/include/c++/14.2.1/array \
   /usr/include/c++/14.2.1/backward/auto_ptr.h \
@@ -716,6 +737,7 @@ CMakeFiles/picotool.dir/main.cpp.o: /home/lucas/tarefa7/build/_deps/picotool-src
   /usr/include/c++/14.2.1/sstream \
   /usr/include/c++/14.2.1/stack \
   /usr/include/c++/14.2.1/stdexcept \
+  /usr/include/c++/14.2.1/stdlib.h \
   /usr/include/c++/14.2.1/streambuf \
   /usr/include/c++/14.2.1/string \
   /usr/include/c++/14.2.1/system_error \
@@ -751,9 +773,11 @@ CMakeFiles/picotool.dir/main.cpp.o: /home/lucas/tarefa7/build/_deps/picotool-src
   /usr/include/gnu/stubs.h \
   /usr/include/inttypes.h \
   /usr/include/libintl.h \
+  /usr/include/limits.h \
   /usr/include/linux/close_range.h \
   /usr/include/linux/errno.h \
   /usr/include/linux/ioctl.h \
+  /usr/include/linux/limits.h \
   /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/pthread.h \
@@ -777,10 +801,12 @@ CMakeFiles/picotool.dir/main.cpp.o: /home/lucas/tarefa7/build/_deps/picotool-src
   /usr/include/unistd.h \
   /usr/include/wchar.h \
   /usr/include/wctype.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/limits.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stdarg.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stdbool.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stddef.h \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stdint.h
+  /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stdint.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/syslimits.h
 
 CMakeFiles/picotool.dir/no_otp.cpp.o: /home/lucas/tarefa7/build/_deps/picotool-src/no_otp.cpp \
   /home/lucas/tarefa7/build/_deps/picotool-src/lib/nlohmann_json/single_include/nlohmann/json.hpp \
@@ -1086,7 +1112,10 @@ picotool: /usr/lib/Scrt1.o \
   bintool/libbintool.a \
   elf/libelf.a \
   elf2uf2/libelf2uf2.a \
-  errors/liberrors.a
+  errors/liberrors.a \
+  lib/mbedtls/library/libmbedcrypto.a \
+  lib/mbedtls/library/libmbedtls.a \
+  lib/mbedtls/library/libmbedx509.a
 
 
 errors/liberrors.a:
@@ -1119,9 +1148,13 @@ CMakeFiles/picotool.dir/lib/whereami/whereami.c.o:
 
 /home/lucas/tarefa7/build/_deps/picotool-src/no_otp.cpp:
 
+/usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/limits.h:
+
 /usr/include/sys/ttydefaults.h:
 
 /usr/include/linux/close_range.h:
+
+/usr/include/limits.h:
 
 /usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/time_members.h:
 
@@ -1217,6 +1250,8 @@ CMakeFiles/picotool.dir/lib/whereami/whereami.c.o:
 
 /usr/include/c++/14.2.1/bits/regex_executor.h:
 
+/usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/syslimits.h:
+
 /usr/include/c++/14.2.1/bits/regex_error.h:
 
 /usr/include/c++/14.2.1/bits/regex_compiler.tcc:
@@ -1279,6 +1314,44 @@ elf/libelf.a:
 
 /usr/include/bits/sigthread.h:
 
+/usr/include/bits/sigstksz.h:
+
+/usr/include/bits/sigstack.h:
+
+/usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/messages_members.h:
+
+/usr/include/c++/14.2.1/sstream:
+
+/usr/include/bits/signum-generic.h:
+
+/usr/include/bits/siginfo-consts.h:
+
+/usr/include/bits/siginfo-consts-arch.h:
+
+/usr/include/bits/siginfo-arch.h:
+
+/usr/include/c++/14.2.1/functional:
+
+/usr/include/bits/sigevent-consts.h:
+
+/usr/include/bits/sigcontext.h:
+
+/usr/include/bits/sigaction.h:
+
+/usr/include/bits/posix_opt.h:
+
+/usr/include/bits/mathcalls.h:
+
+/usr/include/bits/mathcalls-narrow.h:
+
+/usr/include/bits/mathcalls-helper-functions.h:
+
+/usr/include/bits/uio_lim.h:
+
+/usr/include/bits/math-vector.h:
+
+/usr/include/bits/local_lim.h:
+
 /home/lucas/pico-sdk/src/host/pico_platform/include/pico/platform.h:
 
 /home/lucas/tarefa7/build/_deps/picotool-src/bintool/metadata.h:
@@ -1297,17 +1370,21 @@ elf/libelf.a:
 
 /usr/include/c++/14.2.1/type_traits:
 
+lib/mbedtls/library/libmbedx509.a:
+
 /usr/include/bits/types/error_t.h:
 
 /usr/include/c++/14.2.1/bits/regex_scanner.tcc:
 
 /usr/include/c++/14.2.1/initializer_list:
 
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/bignum.h:
+
 /usr/include/c++/14.2.1/cwchar:
 
-/usr/include/c++/14.2.1/concepts:
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/rsa.h:
 
-/usr/include/bits/endian.h:
+/usr/include/c++/14.2.1/concepts:
 
 /usr/include/c++/14.2.1/cerrno:
 
@@ -1351,8 +1428,6 @@ CMakeFiles/picotool.dir/data_locs.cpp.o:
 
 /usr/include/c++/14.2.1/bit:
 
-/usr/include/c++/14.2.1/bits/ptr_traits.h:
-
 /usr/include/c++/14.2.1/bits/predefined_ops.h:
 
 /usr/include/c++/14.2.1/forward_list:
@@ -1368,6 +1443,8 @@ CMakeFiles/picotool.dir/data_locs.cpp.o:
 /usr/include/c++/14.2.1/algorithm:
 
 /usr/include/c++/14.2.1/bits/postypes.h:
+
+/usr/include/bits/xopen_lim.h:
 
 /home/lucas/tarefa7/build/_deps/picotool-src/errors/errors.h:
 
@@ -1389,8 +1466,6 @@ CMakeFiles/picotool.dir/data_locs.cpp.o:
 
 /usr/include/linux/errno.h:
 
-/usr/include/bits/types/timer_t.h:
-
 /usr/include/c++/14.2.1/bits/invoke.h:
 
 /usr/include/c++/14.2.1/bits/stl_deque.h:
@@ -1405,9 +1480,9 @@ CMakeFiles/picotool.dir/data_locs.cpp.o:
 
 /home/lucas/tarefa7/build/_deps/picotool-src/clipp/clipp.h:
 
-/usr/include/bits/math-vector.h:
-
 /usr/include/c++/14.2.1/bits/exception_defines.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/check_config.h:
 
 /usr/include/c++/14.2.1/bits/cpp_type_traits.h:
 
@@ -1422,6 +1497,8 @@ CMakeFiles/picotool.dir/data_locs.cpp.o:
 /usr/include/c++/14.2.1/bits/forward_list.h:
 
 /usr/include/bits/uintn-identity.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/platform_util.h:
 
 /usr/include/c++/14.2.1/bits/stl_relops.h:
 
@@ -1491,6 +1568,8 @@ data_locs.cpp:
 
 /usr/include/bits/types/clock_t.h:
 
+lib/mbedtls/library/libmbedcrypto.a:
+
 /usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/c++allocator.h:
 
 /usr/include/c++/14.2.1/system_error:
@@ -1498,8 +1577,6 @@ data_locs.cpp:
 /usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/error_constants.h:
 
 /usr/include/bits/ioctls.h:
-
-/usr/include/bits/mathcalls.h:
 
 /usr/include/c++/14.2.1/ext/string_conversions.h:
 
@@ -1515,11 +1592,15 @@ data_locs.cpp:
 
 /usr/include/bits/timesize.h:
 
+lib/mbedtls/library/libmbedtls.a:
+
 /usr/include/c++/14.2.1/bits/locale_facets.tcc:
 
-/usr/lib/crti.o:
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/md.h:
 
-/home/lucas/tarefa7/build/_deps/picotool-src/elf/elf_file.h:
+/usr/include/bits/signal_ext.h:
+
+/usr/include/bits/types/mbstate_t.h:
 
 /usr/include/libintl.h:
 
@@ -1531,10 +1612,6 @@ data_locs.cpp:
 
 /usr/include/bits/select.h:
 
-/usr/include/c++/14.2.1/bits/sstream.tcc:
-
-/usr/include/c++/14.2.1/bits/alloc_traits.h:
-
 /usr/include/c++/14.2.1/bits/regex_automaton.h:
 
 /usr/include/c++/14.2.1/bits/stl_bvector.h:
@@ -1544,12 +1621,6 @@ data_locs.cpp:
 /usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/cpu_defines.h:
 
 /usr/include/c++/14.2.1/bits/stl_pair.h:
-
-/usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/messages_members.h:
-
-/usr/include/c++/14.2.1/sstream:
-
-/usr/include/bits/signum-generic.h:
 
 /usr/include/bits/floatn.h:
 
@@ -1569,6 +1640,8 @@ data_locs.cpp:
 
 /usr/include/c++/14.2.1/vector:
 
+/usr/include/bits/posix1_lim.h:
+
 /usr/include/c++/14.2.1/clocale:
 
 /usr/include/wchar.h:
@@ -1578,8 +1651,6 @@ data_locs.cpp:
 /usr/include/c++/14.2.1/bits/hashtable_policy.h:
 
 /usr/include/bits/atomic_wide_counter.h:
-
-/usr/include/bits/posix_opt.h:
 
 /usr/include/bits/stdint-intn.h:
 
@@ -1610,8 +1681,6 @@ data_locs.cpp:
 /usr/include/bits/types/wint_t.h:
 
 /usr/include/c++/14.2.1/bits/basic_ios.h:
-
-/usr/include/bits/sigcontext.h:
 
 /usr/include/c++/14.2.1/version:
 
@@ -1689,7 +1758,13 @@ data_locs.cpp:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stdarg.h:
 
+/usr/include/bits/types/timer_t.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ecdsa.h:
+
 /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stddef.h:
+
+/usr/include/bits/posix2_lim.h:
 
 /home/lucas/tarefa7/build/_deps/picotool-src/lib/whereami/whereami++.cpp:
 
@@ -1713,6 +1788,14 @@ data_locs.cpp:
 
 /usr/include/bits/setjmp.h:
 
+/usr/include/c++/14.2.1/bits/sstream.tcc:
+
+/usr/include/c++/14.2.1/bits/alloc_traits.h:
+
+/home/lucas/tarefa7/build/_deps/picotool-src/bintool/mbedtls_wrapper.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ctr_drbg.h:
+
 /usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/gthr.h:
 
 /usr/include/bits/stdint-least.h:
@@ -1727,6 +1810,8 @@ data_locs.cpp:
 
 /usr/include/bits/waitstatus.h:
 
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/sha256.h:
+
 /usr/include/bits/types/struct___jmp_buf_tag.h:
 
 /usr/include/c++/14.2.1/bits/regex_constants.h:
@@ -1740,10 +1825,6 @@ data_locs.cpp:
 /usr/include/bits/stdlib-bsearch.h:
 
 /usr/include/c++/14.2.1/bits/basic_ios.tcc:
-
-/usr/include/bits/types/mbstate_t.h:
-
-/usr/include/bits/signal_ext.h:
 
 /usr/include/c++/14.2.1/bits/exception_ptr.h:
 
@@ -1771,6 +1852,10 @@ data_locs.cpp:
 
 /usr/include/c++/14.2.1/ios:
 
+/usr/include/bits/endian.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/pk.h:
+
 /usr/include/c++/14.2.1/bits/utility.h:
 
 /usr/include/c++/14.2.1/bits/stl_construct.h:
@@ -1780,8 +1865,6 @@ data_locs.cpp:
 /usr/include/c++/14.2.1/stdlib.h:
 
 /usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/ctype_base.h:
-
-/usr/include/inttypes.h:
 
 /usr/include/linux/limits.h:
 
@@ -1793,12 +1876,6 @@ data_locs.cpp:
 
 /usr/include/string.h:
 
-/usr/include/c++/14.2.1/bits/stl_iterator_base_types.h:
-
-/home/lucas/pico-sdk/src/common/boot_uf2_headers/include/boot/uf2.h:
-
-/usr/include/bits/mathcalls-helper-functions.h:
-
 /usr/include/signal.h:
 
 /usr/include/strings.h:
@@ -1808,6 +1885,42 @@ data_locs.cpp:
 /usr/include/bits/flt-eval-method.h:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/stdint.h:
+
+/usr/include/inttypes.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/aes.h:
+
+/usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/c++locale.h:
+
+/usr/include/errno.h:
+
+/usr/include/bits/getopt_posix.h:
+
+/usr/include/c++/14.2.1/bits/ptr_traits.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/config.h:
+
+/usr/include/c++/14.2.1/bits/stl_iterator_base_types.h:
+
+/home/lucas/pico-sdk/src/common/boot_uf2_headers/include/boot/uf2.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ecp.h:
+
+/usr/lib/crti.o:
+
+/home/lucas/tarefa7/build/_deps/picotool-src/elf/elf_file.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/entropy.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/platform_time.h:
+
+/home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/sha512.h:
+
+/home/lucas/pico-sdk/src/rp2350/hardware_regs/include/hardware/regs/otp_data.h:
+
+/usr/include/bits/types/struct_FILE.h:
+
+/usr/include/bits/environments.h:
 
 /home/lucas/pico-sdk/src/common/boot_picobin_headers/include/boot/picobin.h:
 
@@ -1836,12 +1949,6 @@ data_locs.cpp:
 /usr/include/c++/14.2.1/bits/regex.tcc:
 
 /usr/include/asm/ioctls.h:
-
-/home/lucas/pico-sdk/src/rp2350/hardware_regs/include/hardware/regs/otp_data.h:
-
-/usr/include/bits/types/struct_FILE.h:
-
-/usr/include/bits/environments.h:
 
 /home/lucas/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb/reset_interface.h:
 
@@ -1879,30 +1986,6 @@ data_locs.cpp:
 
 /usr/include/bits/getopt_core.h:
 
-/usr/include/bits/siginfo-consts-arch.h:
-
-/usr/include/bits/sigstack.h:
-
-/usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/c++locale.h:
-
-/usr/include/errno.h:
-
-/usr/include/bits/getopt_posix.h:
-
 /usr/include/c++/14.2.1/bits/mask_array.h:
 
 /usr/include/bits/libm-simd-decl-stubs.h:
-
-/usr/include/bits/mathcalls-narrow.h:
-
-/usr/include/bits/sigaction.h:
-
-/usr/include/c++/14.2.1/functional:
-
-/usr/include/bits/sigevent-consts.h:
-
-/usr/include/bits/siginfo-arch.h:
-
-/usr/include/bits/siginfo-consts.h:
-
-/usr/include/bits/sigstksz.h:

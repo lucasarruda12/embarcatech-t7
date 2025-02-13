@@ -50,13 +50,20 @@ pico_set_program_version(modgame "0.1")
 pico_enable_stdio_uart(modgame 0)
 pico_enable_stdio_usb(modgame 1)
 
+pico_add_library(example_lwip_http_util NOFLAG)
+pico_mirrored_target_link_libraries(example_lwip_http_util INTERFACE
+        pico_lwip_http
+        pico_lwip_mbedtls
+        )
+
 # Add the standard library to the build
 target_link_libraries(modgame
         pico_stdlib    
         pico_rand
-        pico_cyw43_arch_lwip_threadsafe_background
         hardware_i2c
         hardware_pwm
+        pico_cyw43_arch_lwip_threadsafe_background
+        example_lwip_http_util
         )
         
 # Add the standard include files to the build

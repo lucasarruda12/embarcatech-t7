@@ -154,6 +154,8 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "/home/lucas/pico-sdk/src/rp2040/boot_stage2/include"
   "/home/lucas/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/include"
   "/home/lucas/pico-sdk/src/rp2_common/pico_rand/include"
+  "/home/lucas/pico-sdk/src/rp2_common/hardware_i2c/include"
+  "/home/lucas/pico-sdk/src/rp2_common/hardware_pwm/include"
   "/home/lucas/pico-sdk/src/rp2_common/pico_async_context/include"
   "/home/lucas/pico-sdk/src/rp2_common/pico_lwip/include"
   "/home/lucas/pico-sdk/lib/lwip/src/include"
@@ -165,8 +167,6 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "/home/lucas/pico-sdk/src/rp2_common/hardware_dma/include"
   "/home/lucas/pico-sdk/src/rp2_common/hardware_exception/include"
   "/home/lucas/pico-sdk/src/rp2_common/pico_cyw43_driver/include"
-  "/home/lucas/pico-sdk/src/rp2_common/hardware_i2c/include"
-  "/home/lucas/pico-sdk/src/rp2_common/hardware_pwm/include"
   )
 
 # The set of dependency files which are needed:
@@ -184,6 +184,13 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/lucas/pico-sdk/lib/lwip/src/api/netifapi.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/api/netifapi.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/api/netifapi.c.o.d"
   "/home/lucas/pico-sdk/lib/lwip/src/api/sockets.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/api/sockets.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/api/sockets.c.o.d"
   "/home/lucas/pico-sdk/lib/lwip/src/api/tcpip.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/api/tcpip.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/api/tcpip.c.o.d"
+  "/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.o.d"
+  "/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.o.d"
+  "/home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.o.d"
+  "/home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.o.d"
+  "/home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.o.d"
+  "/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.o.d"
+  "/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.o.d"
   "/home/lucas/pico-sdk/lib/lwip/src/core/altcp.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/core/altcp.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/core/altcp.c.o.d"
   "/home/lucas/pico-sdk/lib/lwip/src/core/altcp_alloc.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/core/altcp_alloc.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/core/altcp_alloc.c.o.d"
   "/home/lucas/pico-sdk/lib/lwip/src/core/altcp_tcp.c" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/core/altcp_tcp.c.o" "gcc" "CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/core/altcp_tcp.c.o.d"

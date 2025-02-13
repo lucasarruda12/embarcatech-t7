@@ -1,23 +1,12 @@
-#include "pico/cyw43_arch.h"
 #include "pico/stdlib.h"
 #include <string.h>
 #include <stdio.h>
 
+#include "pico/cyw43_arch.h"
 #include "lwip/apps/http_client.h"
-#include "lwip/dns.h"
-#include "lwip/init.h"
-#include "lwip/netdb.h"
-#include "lwip/tcp.h"
-#include "lwip/udp.h"
-#include "lwip/sockets.h"
 
 #include "wifi.h"
 #include "music.h"
-GET 
-
-#define HTTP_SERVER "thingspeak.mathworks.com"
-#define HTTP_PORT 80
-#define HTTP_REQUEST "GET / HTTP/1.1\r\nHost: https://api.thingspeak.com/update?api_key=9VMYBYO024GGHCIE&field1=0\r\nConnection: close\r\n\r\n"
 
 bool connect_to_wifi() {
     if (cyw43_arch_init()) return false;
@@ -29,49 +18,28 @@ bool connect_to_wifi() {
     return true;
 }
 
-void http_request() {
-    int socket_fd;
-    struct sockaddr_in server_addr;
-    char request[] = "GET / HTTP/1.1\r\nHost: " SERVER "\r\nConnection: close\r\n\r\n";
-    char response[1024];
+void result(void *arg, httpc_result_t httpc_result,
+        u32_t rx_content_len, u32_t srv_res, err_t err)
 
-    // Create socket
-    socket_fd = lwip_socket(AF_INET, SOCK_STREAM, 0);
-    if (socket_fd < 0) {
-        printf("Failed to create socket\n");
-        return;
-    }
+{
+    printf("transfer complete\n");
+    printf("local result=%d\n", httpc_result);
+    printf("http result=%d\n", srv_res);
+}
 
-    // Resolve host
-    struct hostent *server = lwip_gethostbyname(SERVER);
-    if (server == NULL) {
-        printf("DNS lookup failed\n");
-        return;
-    }
+err_t headers(httpc_state_t *connection, void *arg, 
+    struct pbuf *hdr, u16_t hdr_len, u32_t content_len)
+{
+    printf("headers recieved\n");
+    printf("content length=%d\n", content_len);
+    printf("header length %d\n", hdr_len);
+    printf("headers \n");
+    return ERR_OK;
+}
 
-    // Set up the server address struct
-    server_addr.sin_family = AF_INET;
-    server_addr.sin_port = htons(PORT);
-    server_addr.sin_addr.s_addr = *(in_addr_t *)server->h_addr;
-
-    // Connect to server
-    if (lwip_connect(socket_fd, (struct sockaddr *)&server_addr, sizeof(server_addr)) < 0) {
-        printf("Connection failed\n");
-        return;
-    }
-
-    // Send request
-    lwip_write(socket_fd, request, sizeof(request) - 1);
-
-    // Read response
-    int received = lwip_read(socket_fd, response, sizeof(response) - 1);
-    if (received > 0) {
-        response[received] = '\0';
-        printf("Response:\n%s\n", response);
-    } else {
-        printf("No response received\n");
-    }
-
-    // Close socket
-    lwip_close(socket_fd);
+err_t body(void *arg, struct altcp_pcb *conn, 
+                            struct pbuf *p, err_t err)
+{
+    printf("body\n");
+    return ERR_OK;
 }

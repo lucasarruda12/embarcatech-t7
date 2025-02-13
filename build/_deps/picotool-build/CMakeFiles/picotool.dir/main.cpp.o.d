@@ -231,6 +231,29 @@ CMakeFiles/picotool.dir/main.cpp.o: \
  /home/lucas/pico-sdk/src/common/boot_picoboot_headers/include/boot/picoboot_constants.h \
  /home/lucas/tarefa7/build/_deps/picotool-src/elf/addresses.h \
  /home/lucas/tarefa7/build/_deps/picotool-src/bintool/bintool.h \
+ /home/lucas/tarefa7/build/_deps/picotool-src/bintool/mbedtls_wrapper.h \
+ /usr/include/c++/14.2.1/stdlib.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/sha256.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/config.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/check_config.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/limits.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/syslimits.h \
+ /usr/include/limits.h /usr/include/bits/posix1_lim.h \
+ /usr/include/bits/local_lim.h /usr/include/linux/limits.h \
+ /usr/include/bits/posix2_lim.h /usr/include/bits/xopen_lim.h \
+ /usr/include/bits/uio_lim.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ecdsa.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ecp.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/bignum.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/md.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/platform_util.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/platform_time.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ctr_drbg.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/aes.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/entropy.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/sha512.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/pk.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/rsa.h \
  /home/lucas/tarefa7/build/_deps/picotool-src/elf/elf_file.h \
  /usr/include/c++/14.2.1/fstream \
  /usr/include/c++/14.2.1/x86_64-pc-linux-gnu/bits/basic_file.h \

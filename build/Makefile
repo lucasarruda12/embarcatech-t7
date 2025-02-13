@@ -493,6 +493,174 @@ home/lucas/pico-sdk/lib/lwip/src/api/tcpip.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/api/tcpip.c.s
 .PHONY : home/lucas/pico-sdk/lib/lwip/src/api/tcpip.c.s
 
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.o: home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.o
+
+# target to build an object file
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.o
+
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.i: home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.i
+
+# target to preprocess a source file
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.i
+
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.s: home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.s
+
+# target to generate assembly for a file
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.c.s
+
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.o: home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.o
+
+# target to build an object file
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.o
+
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.i: home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.i
+
+# target to preprocess a source file
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.i
+
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.s: home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.s
+
+# target to generate assembly for a file
+home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c.s
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.o: home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.o
+
+# target to build an object file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.o
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.i: home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.i
+
+# target to preprocess a source file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.i
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.s: home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.s
+
+# target to generate assembly for a file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.c.s
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.o: home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.o
+
+# target to build an object file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.o
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.i: home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.i
+
+# target to preprocess a source file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.i
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.s: home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.s
+
+# target to generate assembly for a file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.c.s
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.o: home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.o
+
+# target to build an object file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.o
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.i: home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.i
+
+# target to preprocess a source file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.i
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.s: home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.s
+
+# target to generate assembly for a file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.c.s
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.o: home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.o
+
+# target to build an object file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.o
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.i: home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.i
+
+# target to preprocess a source file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.i
+
+home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.s: home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.s
+
+# target to generate assembly for a file
+home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.c.s
+
+home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.o: home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.o
+
+# target to build an object file
+home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.o
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.o
+
+home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.i: home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.i
+
+# target to preprocess a source file
+home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.i
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.i
+
+home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.s: home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.s
+
+# target to generate assembly for a file
+home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/modgame.dir/build.make CMakeFiles/modgame.dir/home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.s
+.PHONY : home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.c.s
+
 home/lucas/pico-sdk/lib/lwip/src/core/altcp.o: home/lucas/pico-sdk/lib/lwip/src/core/altcp.c.o
 .PHONY : home/lucas/pico-sdk/lib/lwip/src/core/altcp.o
 
@@ -4641,6 +4809,27 @@ help:
 	@echo "... home/lucas/pico-sdk/lib/lwip/src/api/tcpip.o"
 	@echo "... home/lucas/pico-sdk/lib/lwip/src/api/tcpip.i"
 	@echo "... home/lucas/pico-sdk/lib/lwip/src/api/tcpip.s"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.o"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.i"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls.s"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.o"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.i"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/altcp_tls/altcp_tls_mbedtls_mem.s"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.o"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.i"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/altcp_proxyconnect.s"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.o"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.i"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/fs.s"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.o"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.i"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/http_client.s"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.o"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.i"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/http/httpd.s"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.o"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.i"
+	@echo "... home/lucas/pico-sdk/lib/lwip/src/apps/snmp/snmpv3_mbedtls.s"
 	@echo "... home/lucas/pico-sdk/lib/lwip/src/core/altcp.o"
 	@echo "... home/lucas/pico-sdk/lib/lwip/src/core/altcp.i"
 	@echo "... home/lucas/pico-sdk/lib/lwip/src/core/altcp.s"

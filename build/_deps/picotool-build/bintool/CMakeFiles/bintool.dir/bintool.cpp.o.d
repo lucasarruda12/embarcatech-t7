@@ -185,11 +185,35 @@ bintool/CMakeFiles/bintool.dir/bintool.cpp.o: \
  /home/lucas/tarefa7/build/_deps/picotool-src/elf/elf.h \
  /usr/include/c++/14.2.1/sstream /usr/include/c++/14.2.1/bits/sstream.tcc \
  /home/lucas/tarefa7/build/_deps/picotool-src/elf/addresses.h \
+ /home/lucas/tarefa7/build/_deps/picotool-src/bintool/mbedtls_wrapper.h \
+ /usr/include/c++/14.2.1/stdlib.h /usr/include/assert.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/sha256.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/config.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/check_config.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/limits.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/include/syslimits.h \
+ /usr/include/limits.h /usr/include/bits/posix1_lim.h \
+ /usr/include/bits/local_lim.h /usr/include/linux/limits.h \
+ /usr/include/bits/posix2_lim.h /usr/include/bits/xopen_lim.h \
+ /usr/include/bits/uio_lim.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ecdsa.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ecp.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/bignum.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/md.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/platform_util.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/platform_time.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/ctr_drbg.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/aes.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/entropy.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/sha512.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/pk.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/rsa.h \
+ /home/lucas/pico-sdk/lib/mbedtls/include/mbedtls/error.h \
  /home/lucas/tarefa7/build/_deps/picotool-src/bintool/bintool.h \
  /usr/include/c++/14.2.1/functional \
  /usr/include/c++/14.2.1/bits/std_function.h \
  /home/lucas/tarefa7/build/_deps/picotool-src/bintool/metadata.h \
  /usr/include/c++/14.2.1/iterator \
  /usr/include/c++/14.2.1/bits/stream_iterator.h \
- /usr/include/c++/14.2.1/cassert /usr/include/assert.h \
+ /usr/include/c++/14.2.1/cassert \
  /home/lucas/tarefa7/build/_deps/picotool-src/errors/errors.h

@@ -10,6 +10,9 @@ picotool: \
   bintool/libbintool.a \
   elf2uf2/libelf2uf2.a \
   errors/liberrors.a \
+  lib/mbedtls/library/libmbedtls.a \
+  lib/mbedtls/library/libmbedx509.a \
+  lib/mbedtls/library/libmbedcrypto.a \
   elf/libelf.a \
   errors/liberrors.a \
   /usr/lib/gcc/x86_64-pc-linux-gnu/14.2.1/../../../../lib/libstdc++.so \
@@ -61,6 +64,12 @@ bintool/libbintool.a:
 elf2uf2/libelf2uf2.a:
 
 errors/liberrors.a:
+
+lib/mbedtls/library/libmbedtls.a:
+
+lib/mbedtls/library/libmbedx509.a:
+
+lib/mbedtls/library/libmbedcrypto.a:
 
 elf/libelf.a:
 

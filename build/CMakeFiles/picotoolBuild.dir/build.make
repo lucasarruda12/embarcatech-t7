@@ -82,6 +82,15 @@ CMakeFiles/picotoolBuild-complete: picotool/src/picotoolBuild-stamp/picotoolBuil
 	/usr/bin/cmake -E touch /home/lucas/tarefa7/build/CMakeFiles/picotoolBuild-complete
 	/usr/bin/cmake -E touch /home/lucas/tarefa7/build/picotool/src/picotoolBuild-stamp/picotoolBuild-done
 
+picotool/src/picotoolBuild-stamp/picotoolBuild-install:
+.PHONY : picotool/src/picotoolBuild-stamp/picotoolBuild-install
+
+picotool/src/picotoolBuild-stamp/picotoolBuild-build:
+.PHONY : picotool/src/picotoolBuild-stamp/picotoolBuild-build
+
+picotool/src/picotoolBuild-stamp/picotoolBuild-install:
+.PHONY : picotool/src/picotoolBuild-stamp/picotoolBuild-install
+
 picotool/src/picotoolBuild-stamp/picotoolBuild-build: picotool/src/picotoolBuild-stamp/picotoolBuild-configure
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/lucas/tarefa7/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Performing build step for 'picotoolBuild'"
 	cd /home/lucas/tarefa7/build/_deps/picotool-build && $(MAKE)
@@ -102,6 +111,9 @@ picotool/src/picotoolBuild-stamp/picotoolBuild-install: picotool/src/picotoolBui
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/lucas/tarefa7/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Performing install step for 'picotoolBuild'"
 	cd /home/lucas/tarefa7/build/_deps/picotool-build && $(MAKE) install
 
+picotool/src/picotoolBuild-stamp/picotoolBuild-build:
+.PHONY : picotool/src/picotoolBuild-stamp/picotoolBuild-build
+
 picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/lucas/tarefa7/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Creating directories for 'picotoolBuild'"
 	/usr/bin/cmake -Dcfgdir= -P /home/lucas/tarefa7/build/picotool/tmp/picotoolBuild-mkdirs.cmake
@@ -117,6 +129,9 @@ picotool/src/picotoolBuild-stamp/picotoolBuild-test: picotool/src/picotoolBuild-
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/lucas/tarefa7/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Performing test step for 'picotoolBuild'"
 	cd /home/lucas/tarefa7/build/_deps/picotool-build && /home/lucas/tarefa7/build/_deps/picotool/picotool version 2.1.0
 	cd /home/lucas/tarefa7/build/_deps/picotool-build && /usr/bin/cmake -E touch /home/lucas/tarefa7/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test
+
+picotool/src/picotoolBuild-stamp/picotoolBuild-install:
+.PHONY : picotool/src/picotoolBuild-stamp/picotoolBuild-install
 
 picotool/src/picotoolBuild-stamp/picotoolBuild-update: picotool/src/picotoolBuild-stamp/picotoolBuild-update-info.txt
 picotool/src/picotoolBuild-stamp/picotoolBuild-update: picotool/src/picotoolBuild-stamp/picotoolBuild-download
