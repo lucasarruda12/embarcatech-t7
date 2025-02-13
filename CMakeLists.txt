@@ -15,9 +15,9 @@ if(WIN32)
 else()
     set(USERHOME $ENV{HOME})
 endif()
-set(sdkVersion 2.1.0)
+set(sdkVersion 1.5.1)
 set(toolchainVersion 13_3_Rel1)
-set(picotoolVersion 2.0.0)
+set(picotoolVersion 2.1.0)
 set(picoVscode ${USERHOME}/.pico-sdk/cmake/pico-vscode.cmake)
 if (EXISTS ${picoVscode})
     include(${picoVscode})
@@ -34,8 +34,14 @@ project(modgame C CXX ASM)
 pico_sdk_init()
 
 # Add executable. Default name is the project name, version 0.1
-
-add_executable(modgame modgame.c inc/ssd1306_i2c.c question.c display.c music.c)
+add_executable(modgame 
+    src/modgame.c
+    src/question.c
+    src/display.c
+    src/music.c
+    src/wifi.c
+    include/inc/ssd1306_i2c.c
+)
 
 pico_set_program_name(modgame "modgame")
 pico_set_program_version(modgame "0.1")
@@ -46,20 +52,17 @@ pico_enable_stdio_usb(modgame 1)
 
 # Add the standard library to the build
 target_link_libraries(modgame
+        pico_stdlib    
         pico_rand
+        pico_cyw43_arch_lwip_threadsafe_background
+        hardware_i2c
         hardware_pwm
-        hardware_clocks
-        pico_stdlib)
-
+        )
+        
 # Add the standard include files to the build
 target_include_directories(modgame PRIVATE
-  ${CMAKE_CURRENT_LIST_DIR}
+    ${CMAKE_CURRENT_LIST_DIR}/include
 )
-
-# Add any user requested libraries
-target_link_libraries(modgame 
-        hardware_i2c
-        )
 
 pico_add_extra_outputs(modgame)
 

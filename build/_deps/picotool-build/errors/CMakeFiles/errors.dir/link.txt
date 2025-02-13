@@ -1,0 +1,2 @@
+/sbin/ar qc liberrors.a CMakeFiles/errors.dir/errors.cpp.o
+/sbin/ranlib liberrors.a

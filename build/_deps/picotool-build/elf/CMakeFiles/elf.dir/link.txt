@@ -1,0 +1,2 @@
+/sbin/ar qc libelf.a CMakeFiles/elf.dir/elf_file.cpp.o
+/sbin/ranlib libelf.a

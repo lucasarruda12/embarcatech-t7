@@ -1,0 +1,2 @@
+/sbin/ar qc libbintool.a CMakeFiles/bintool.dir/bintool.cpp.o
+/sbin/ranlib libbintool.a
