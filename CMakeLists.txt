@@ -62,6 +62,7 @@ target_link_libraries(modgame
         pico_rand
         hardware_i2c
         hardware_pwm
+        hardware_timer
         pico_cyw43_arch_lwip_threadsafe_background
         example_lwip_http_util
         )

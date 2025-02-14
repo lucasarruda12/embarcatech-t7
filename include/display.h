@@ -6,5 +6,6 @@
 int setup_display();
 int display_question(Question, int, int);
 int display_defeat_screen(int);
+int display_message(char*, char*);
 
 #endif

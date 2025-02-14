@@ -67,6 +67,7 @@ CMakeFiles/modgame.dir/src/modgame.c.o: /home/lucas/tarefa7/src/modgame.c \
  /home/lucas/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
  /home/lucas/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h \
  /home/lucas/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
+ /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
  /home/lucas/pico-sdk/src/rp2_common/pico_multicore/include/pico/multicore.h \
  /home/lucas/pico-sdk/src/common/pico_sync/include/pico/sync.h \
  /home/lucas/pico-sdk/src/common/pico_sync/include/pico/sem.h \
@@ -101,7 +102,6 @@ CMakeFiles/modgame.dir/src/modgame.c.o: /home/lucas/tarefa7/src/modgame.c \
  /usr/arm-none-eabi/include/machine/time.h \
  /usr/arm-none-eabi/include/sys/_locale.h \
  /usr/arm-none-eabi/include/machine/_time.h \
- /home/lucas/pico-sdk/src/rp2_common/pico_rand/include/pico/rand.h \
  /usr/arm-none-eabi/include/stdlib.h \
  /usr/arm-none-eabi/include/machine/stdlib.h \
  /usr/arm-none-eabi/include/alloca.h \

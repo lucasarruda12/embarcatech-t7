@@ -48,8 +48,8 @@ int display_question(Question q, int a, int b) {
     sprintf(text[1], "w%d z %dy x %d", q.a, q.b, q.m);
     sprintf(text[2], " ");
     sprintf(text[3], " ");
-    sprintf(text[4], "ar %d", a);
-    sprintf(text[5], "br %d", b);
+    sprintf(text[4], "ay %d", a);
+    sprintf(text[5], "by %d", b);
 
     int y = 0;
     for (uint i = 0; i < 6; i++)
@@ -67,18 +67,30 @@ int display_defeat_screen(int points) {
     reset_display();
 
     char text[6][20];
-    sprintf(text[0], "               ");
-    sprintf(text[1], "  FIM DE JOGO  ");
-    sprintf(text[3], "               ");
-    sprintf(text[4], " voce conseguiu");
-    sprintf(text[5], "    %d pontos  ", points);
+    sprintf(text[0], "  FIM DE JOGO  ");
+    sprintf(text[1], "               ");
+    sprintf(text[2], " voce conseguiu");
+    sprintf(text[3], "    %d pontos  ", points);
+    sprintf(text[4], "               ");
+    sprintf(text[5], " ENVIANDO DADOS");
 
-    int y = 0;
+    int y = 8;
     for (uint i = 0; i < 6; i++)
     {
         ssd1306_draw_string(ssd, 2, y, text[i]);
         y += 8;
     }
+
+    render_on_display(ssd, &frame_area);
+}
+
+int display_message(char* s1, char* s2) {
+    char t1[20];
+    char t2[20];
+    sprintf(t1, "%s", s1);
+    sprintf(t2, "%s", s2);
+    ssd1306_draw_string(ssd, 2, 24, t1);
+    ssd1306_draw_string(ssd, 2, 32, t2);
 
     render_on_display(ssd, &frame_area);
 }

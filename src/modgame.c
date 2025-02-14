@@ -1,9 +1,10 @@
 #include <stdio.h>
 #include "pico/stdlib.h"
+#include "pico/rand.h"
 #include "pico/multicore.h"
-
 #include "pico/cyw43_arch.h"
 #include "lwip/apps/http_client.h"
+#include "hardware/timer.h"
 
 #include "question.h"
 #include "display.h"
@@ -21,6 +22,14 @@ volatile int button_pressed;
 
 // Guarda o numero de respostas corretas durante o jogo
 volatile int correct_answers = 0;
+
+// Guarda o tempo que se passou desde o comeco da partida
+volatile int match_timer = 0;
+
+// Para guardar informacoes de baixo nivel sobre
+// o estado de execucao do timer
+struct repeating_timer timer;
+
 
 // A funcao que realmente faz a requisicao http para a api do thingspeak
 void send_information_to_thingspeak(int points) {
@@ -67,10 +76,28 @@ void setup_button(int button) {
     gpio_set_irq_enabled_with_callback(button, GPIO_IRQ_EDGE_FALL, true, button_isr_handler);
 }
 
-int calculate_points() {
-    // O total de pontos e igual ao numero de acertos * 5
-    // dividido pelo tempo decorrido
-    return correct_answers * 3; // / timer
+bool timer_callback(struct repeating_timer* t) {
+    printf("%d", match_timer);
+    match_timer += 1;
+
+    return true;
+}
+
+void start_new_game() {
+    // Funcao que roda antes do jogo comecar,
+    // para preparar as variaveis de pontos
+    // e os callbacks de timer
+    correct_answers = 0;
+    match_timer = 0;
+
+    // Cancelo o timer anterior e adiciono um novo,
+    // para evitar que o match_timer fique fora
+    // de sincronia
+    cancel_repeating_timer(&timer);
+    add_repeating_timer_ms(1000, timer_callback, NULL, &timer);
+
+    // Aviso que o tempo comecou a contar!
+    play_victory_sound();
 }
 
 void end_game() {
@@ -78,9 +105,8 @@ void end_game() {
     // o jogador tem uma resposta sonora
     play_defeat_sound();
 
-    int points = calculate_points();
-
     // Uma resposta visual
+    int points = correct_answers * 30 / match_timer;
     display_defeat_screen(points);
 
     // A execucao e parada por 5 segundos, para
@@ -90,8 +116,8 @@ void end_game() {
     // Os dados sao enviados para o thingspeak nesse momento
     send_information_to_thingspeak(points);
 
-    correct_answers = 0;
-    // timer = 0;
+    // O jogo nao pode parar!
+    start_new_game();
 }
 
 void correct_answer() {
@@ -104,8 +130,6 @@ void correct_answer() {
 
 int main(void) {
     // Preparando perifericos //////////
-    // Mensagem de carregamento no display
-    // display_loading_peripherals();
     stdio_init_all();
     setup_display();
     setup_buzzer();
@@ -115,16 +139,25 @@ int main(void) {
 
     // Conectando com o wifi ///////////
     // (credenciais em include/wifi.h) /
-    // display_loading_wifi();
+    display_message("   conectando     ", "     a rede       ");
     connect_to_wifi();
-    play_victory_sound();
     ////////////////////////////////////
+
+    start_new_game();
 
     while(1){
         // Gera uma questao aleatoria //////
         // e mostra no display /////////////
         Question q = generate_random_question();
-        display_question(q, generate_answer(q), generate_bait(q));
+        int correct_option = (get_rand_32() % 2) + 5;
+        int answer = generate_answer(q);
+        int bait = generate_bait(q);
+
+        if (correct_option == BUTTON_A) {
+            display_question(q, answer, bait);
+        } else {
+            display_question(q, bait, answer);
+        }
         ////////////////////////////////////
 
         // Espera pelo usuario /////////////
@@ -134,8 +167,8 @@ int main(void) {
         ////////////////////////////////////
 
         // Trata qual botao foi pressionado
-        if (button_pressed == BUTTON_A) correct_answer();
-        if (button_pressed == BUTTON_B) end_game();
+        if (button_pressed == correct_option) correct_answer();
+        if (button_pressed != correct_option) end_game();
         ////////////////////////////////////
     }
 
