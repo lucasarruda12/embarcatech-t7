@@ -77,9 +77,14 @@ void setup_button(int button) {
 }
 
 bool timer_callback(struct repeating_timer* t) {
-    printf("%d", match_timer);
+    // O unico trabalho do callback
+    // e incrementar o tempo que passou durante
+    // a partida
+    //
+    // (o que pode trazer pequenas imprecisoes,
+    // mas sao toleraveis, ja que o proprio calculo
+    // dos pontos tambem vai ser impreciso)
     match_timer += 1;
-
     return true;
 }
 
@@ -143,7 +148,10 @@ int main(void) {
     connect_to_wifi();
     ////////////////////////////////////
 
+    // reseto inicialmente as variaveis
+    // de pontos e o timer
     start_new_game();
+    ////////////////////////////////////
 
     while(1){
         // Gera uma questao aleatoria //////
